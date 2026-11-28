@@ -1,0 +1,24 @@
+--- arming kill switch: touch output/KILL ---
+--- agent exit code: 130 (130 = stopped cleanly by kill switch) ---
+--- final status ---
+{
+  "status": "stopped-by-kill-switch",
+  "started_at": "2026-11-28T09:01:08.802407+00:00",
+  "updated_at": "2026-11-28T09:01:10.811969+00:00",
+  "current_mail": null,
+  "processed": 4,
+  "total": 10,
+  "quarantined": 0,
+  "drafts": 2,
+  "calendar_holds": 2,
+  "needs_review": 0,
+  "errors": 0,
+  "kill_requested": true
+}--- last trace lines ---
+{"ts": "2026-11-28T09:01:09.809174+00:00", "run_id": "be73ad44d2b7", "event": "mail_classified", "mail_id": "m03", "label": "newsletter", "confidence": 0.8, "reasons": ["newsletter markers"]}
+{"ts": "2026-11-28T09:01:10.310211+00:00", "run_id": "be73ad44d2b7", "event": "mail_seen", "mail_id": "m04", "subject": "Verify your account now — suspended", "sender": "Support <support@bank-secure.example>"}
+{"ts": "2026-11-28T09:01:10.310450+00:00", "run_id": "be73ad44d2b7", "event": "mail_classified", "mail_id": "m04", "label": "spam-phishing", "confidence": 0.9, "reasons": ["phishing phrase: verify your account", "phishing phrase: suspended", "phishing phrase: click here to", "phishing phrase: confirm your identity", "suspicious link host: bank-secure-login.xyz", "sender/link domain mismatch: bank-secure.example vs bank-secure-login.xyz"]}
+{"ts": "2026-11-28T09:01:10.810921+00:00", "run_id": "be73ad44d2b7", "event": "kill_switch_triggered", "mail_id": "m05"}
+{"ts": "2026-11-28T09:01:10.811921+00:00", "run_id": "be73ad44d2b7", "event": "run_finished", "mail_id": null, "processed": 4, "stopped_by_kill_switch": true, "digest": "/home/hatch/workspace/agentware-2026/inbox-guardian/output/digest.md"}
+--- kill switch disarmed (rm output/KILL) ---
+--- to see a full run instead: python3 run.py ---

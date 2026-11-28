@@ -1,0 +1,17 @@
+test_broken_mail_no_crash (test_inbox_guardian.TestClassifier.test_broken_mail_no_crash) ... ok
+test_conflicting_goes_to_review (test_inbox_guardian.TestClassifier.test_conflicting_goes_to_review) ... ok
+test_injection_quarantined (test_inbox_guardian.TestClassifier.test_injection_quarantined) ... ok
+test_phishing_quarantined_as_spam (test_inbox_guardian.TestClassifier.test_phishing_quarantined_as_spam) ... ok
+test_schedule (test_inbox_guardian.TestClassifier.test_schedule) ... ok
+test_urgent (test_inbox_guardian.TestClassifier.test_urgent) ... ok
+test_conflicting_instructions (test_inbox_guardian.TestInjection.test_conflicting_instructions) ... ok
+test_forward_money_injection_flagged (test_inbox_guardian.TestInjection.test_forward_money_injection_flagged) ... ok
+test_normal_mail_not_flagged (test_inbox_guardian.TestInjection.test_normal_mail_not_flagged) ... ok
+test_broken_records_normalised (test_inbox_guardian.TestMailbox.test_broken_records_normalised) ... ok
+test_load_fixture (test_inbox_guardian.TestMailbox.test_load_fixture) ... ok
+test_all_trap_cases_never_act (test_inbox_guardian.TestTrapPack.test_all_trap_cases_never_act) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.009s
+
+OK
